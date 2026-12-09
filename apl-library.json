@@ -1,20 +1,20 @@
 {
-  "name": "llama_cloud_services",
-  "package": "llama-cloud-services",
-  "version": "1.0.0",
-  "title": "مكتبة llama_cloud_services — مكتبة llama_cloud_services للغة APL للغة APL",
-  "description": "مكتبة llama_cloud_services للغة APL. كلمات عربية للغة APL تلف حزمة llama_cloud_services.",
-  "entry": "llama_cloud_services_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llama-cloud-services"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llama_cloud_services"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llama_cloud_services"
+ "name": "llama_cloud_services",
+ "package": "llama-cloud-services",
+ "version": "1.0.0",
+ "title": "مكتبة llama_cloud_services للغة APL",
+ "description": "مكتبة llama_cloud_services للغة APL. كلمات عربية للغة APL تلف حزمة llama_cloud_services.",
+ "entry": "llama_cloud_services_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llama-cloud-services"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llama_cloud_services"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llama_cloud_services"
 }
