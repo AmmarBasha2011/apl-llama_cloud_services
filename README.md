@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة llama_cloud_services للغة APL
 
 مكتبة llama_cloud_services للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llama_cloud_services`.
